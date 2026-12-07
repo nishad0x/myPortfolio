@@ -6,7 +6,7 @@
 
   Minimalist personal portfolio engineered with zero dependencies.
 
-  [Live Site](https://myportfolio.nishad0x.workers.dev/) · [GitHub](https://github.com/nishad0x) · [LinkedIn](https://www.linkedin.com/in/nishad0x/) · [Unsplash](https://unsplash.com/@nishad0x)
+  [Live Site](https://nishad0x.github.io/myPortfolio/) · [GitHub](https://github.com/nishad0x) · [LinkedIn](https://www.linkedin.com/in/nishad0x/) · [Unsplash](https://unsplash.com/@nishad0x)
 
 </div>
 
@@ -52,5 +52,5 @@ Open `http://localhost:8000` in your browser.
 ---
 
 <div align="center">
-  <sub>© 2026 Nishad Sharma</sub>
+  <sub>© 2026 Nishad</sub>
 </div>
